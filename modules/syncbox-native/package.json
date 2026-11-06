@@ -1,0 +1,7 @@
+{
+  "name": "syncbox-native",
+  "version": "1.0.0",
+  "description": "SyncBox Kotlin Android Native Engine (MediaProjection, Zero-Copy Edge Extraction, USB Host Serial, Low-Latency UDP/TCP & mDNS)",
+  "main": "index.ts",
+  "types": "index.ts"
+}
